@@ -1,11 +1,7 @@
-class Solution {
-public:
-    bool isPalindrome(int x) {
-        string check = to_string(x);
-        string rev = check;
-        reverse(rev.begin(),rev.end());
-        return rev == check;
+class Solution:
+    def isPalindrome(self, x: int) -> bool:
+        return str(x) == str(x)[::-1]
+
 
         
-    }
-};
+        
