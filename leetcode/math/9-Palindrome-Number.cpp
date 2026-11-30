@@ -1,17 +1,12 @@
-class Solution {
-public:
-    bool isPalindrome(int x) {
-        if (x<0) return 0;
-        long int revnum = 0;
-        long int n = x;
-        while (x!=0){
-            long int ld  = x%10;
-            revnum = (revnum*10)+ld;
-            x = x/10;
-
-        }
-        if (revnum == n) return true;
-        else return false;
-        
+bool isPalindrome(long long  x) {
+    if (x <0) return false;
+    long long  n = x;
+    long long  revnum = 0;
+    while (n != 0){
+        long long  ld = n % 10;
+        revnum = (revnum*10)+ld;
+        n = n/10;
     }
-};
+    if (revnum == x) return true;
+    else return false;
+}
