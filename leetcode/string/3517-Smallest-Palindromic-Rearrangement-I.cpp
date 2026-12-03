@@ -6,7 +6,7 @@ public:
             return s;
         string ans = "";
         string res = "";
-        for (int i = 0; i < n >> 1;i++) { // (n >> 1) basically means n/2 in bit manipulation.
+        for (int i = 0; i < n/2;i++) { 
             ans += s[i];
         }
         sort(ans.begin(), ans.end());
