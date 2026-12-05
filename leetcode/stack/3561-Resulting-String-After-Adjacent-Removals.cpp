@@ -2,10 +2,10 @@ class Solution {
 public:
     string resultingString(string s) {
         string st;
-        for (int  i = 0;i<s.size();i++){
-            if (!st.empty()){
-                int lc = abs (st.back()-s[i]);
-                if (lc == 1 || lc == 25){
+        for (int i = 0; i < s.size(); i++) {
+            if (!st.empty()) {
+                int lc = abs(st.back() - s[i]);
+                if (lc == 1 || lc == 25) {
                     st.pop_back();
                     continue;
                 }
@@ -13,6 +13,5 @@ public:
             st.push_back(s[i]);
         }
         return st;
-
     }
 };
