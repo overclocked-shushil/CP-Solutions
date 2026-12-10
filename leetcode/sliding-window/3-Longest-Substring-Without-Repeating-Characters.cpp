@@ -1,7 +1,7 @@
 class Solution {
 public:
     int lengthOfLongestSubstring(string s) {
-        if (s.empty())return 0;
+        if (s.empty()) return 0;
         int n = s.size();
         vector<int> hash(256, -1);
         int l = 0;
@@ -10,7 +10,7 @@ public:
         while (r < n) {
             if (hash[s[r]] != -1) {
                 if (hash[s[r] >= l]) {
-                    l = max (hash[s[r]] + 1,l);
+                    l = max(hash[s[r]] + 1, l);
                 }
             }
             int len = r - l + 1;
