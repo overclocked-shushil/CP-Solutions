@@ -1,6 +1,6 @@
 class Solution {
 public:
-    int atmost(vector<int>& nums, int k){
+    int atmost(vector<int>& nums, int k) {
         int n = nums.size();
         unordered_map<int, int> mpp;
         int r = 0;
@@ -17,13 +17,13 @@ public:
                 }
             }
             if (mpp.size() <= k) {
-                count += (r-l+1);
+                count += (r - l + 1);
             }
             r++;
         }
         return count;
     }
     int subarraysWithKDistinct(vector<int>& nums, int k) {
-        return atmost(nums,k)-atmost(nums,k-1);
+        return atmost(nums, k) - atmost(nums, k - 1);
     }
 };
