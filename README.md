@@ -8,7 +8,7 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 549**
+**Total solved: 550**
 
 ## Codeforces
 
@@ -26,11 +26,11 @@ Solutions by [overclocked.shushil](https://codeforces.com/profile/overclocked.sh
 
 Solutions organized by primary topic folder.
 
-**Solved: 509**
+**Solved: 510**
 
 | Topic | Solved |
 | --- | --- |
-| [array](./leetcode/array) | 115 |
+| [array](./leetcode/array) | 116 |
 | [backtracking](./leetcode/backtracking) | 11 |
 | [binary-search](./leetcode/binary-search) | 40 |
 | [bit-manipulation](./leetcode/bit-manipulation) | 4 |
