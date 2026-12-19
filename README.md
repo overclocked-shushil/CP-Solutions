@@ -8,7 +8,7 @@ Codeforces, LeetCode, CSES, CodeChef &amp; GeeksforGeeks solutions, organized cl
 
 Synced automatically by SolveBase.
 
-**Total solved: 560**
+**Total solved: 561**
 
 ## Codeforces
 
@@ -26,7 +26,7 @@ Solutions by [overclocked.shushil](https://codeforces.com/profile/overclocked.sh
 
 Solutions organized by primary topic folder.
 
-**Solved: 520**
+**Solved: 521**
 
 | Topic | Solved |
 | --- | --- |
@@ -51,7 +51,7 @@ Solutions organized by primary topic folder.
 | [string](./leetcode/string) | 37 |
 | [tree](./leetcode/tree) | 4 |
 | [trie](./leetcode/trie) | 1 |
-| [two-pointers](./leetcode/two-pointers) | 46 |
+| [two-pointers](./leetcode/two-pointers) | 47 |
 | [union-find](./leetcode/union-find) | 4 |
 
 
@@ -91,5 +91,5 @@ Solutions organized by difficulty level.
 | [Hard](./geeksforgeeks/Hard) | 2 |
 
 
-_Last updated: 2026-12-17_
+_Last updated: 2026-12-19_
 <!-- /cf-sync -->
