@@ -6,7 +6,7 @@ public:
         for (int i = 1;i<nums.size();i++){
             if (nums[i] == nums[i-1]) count++;
             else count = 1;
-            ans+= 1LL*count;
+            ans+= count;
         }
         return ans;
     }
