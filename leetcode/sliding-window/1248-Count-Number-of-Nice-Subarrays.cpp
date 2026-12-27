@@ -24,7 +24,6 @@ public:
                 n = 0;
             else
                 n = 1;
-            cout << n;
         }
         return func(nums, k) - func(nums, k - 1);
     }
