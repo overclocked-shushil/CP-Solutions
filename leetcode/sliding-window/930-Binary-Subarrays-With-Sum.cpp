@@ -1,16 +1,24 @@
 class Solution {
 public:
-    int numSubarraysWithSum(vector<int>& nums, int goal) {
-        unordered_map <int , int>mpp;
-        mpp[0] =1;
-        int prefixsum = 0;
+    int func(vector<int>& nums, int goal) {
+        int r = 0;
+        int l = 0;
+        int sum = 0;
         int count = 0;
-        for (int i = 0; i<nums.size();i++){
-            prefixsum +=nums[i];
-            int remove = prefixsum - goal;
-            count += mpp[remove];
-            mpp[prefixsum]+=1;
+        if (goal < 0)
+            return 0;
+        while (r < nums.size()) {
+            sum += nums[r];
+            while (sum > goal) {
+                sum -= nums[l];
+                l++;
+            }
+            count += (r - l + 1);
+            r++;
         }
-        return count; 
+        return count;
+    }
+    int numSubarraysWithSum(vector<int>& nums, int goal) {
+        return func(nums, goal) - func(nums, goal - 1);
     }
 };
