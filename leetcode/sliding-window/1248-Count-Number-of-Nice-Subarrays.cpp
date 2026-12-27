@@ -8,9 +8,9 @@ public:
         if (k < 0)
             return 0;
         while (r < nums.size()) {
-            sum += nums[r];
+            sum += (nums[r]%2);
             while (sum > k) {
-                sum -= nums[l];
+                sum -= (nums[l]%2);
                 l++;
             }
             count += (r - l + 1);
@@ -19,12 +19,6 @@ public:
         return count;
     }
     int numberOfSubarrays(vector<int>& nums, int k) {
-        for (int &n : nums) {
-            if (n % 2 == 0)
-                n = 0;
-            else
-                n = 1;
-        }
         return func(nums, k) - func(nums, k - 1);
     }
 };
