@@ -1,17 +1,20 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        vector <int> ans;
-        for (int i = 0;i<s.size();i++){
-            if (s[i] >= '0' && s[i] <= '9' ){
-                if (find(ans.begin(), ans.end(), s[i]-'0') != ans.end()) {
-
+        int last = -1;
+        int secondlast = -1;
+        for (char c : s){
+            if (isdigit(c)){
+                int num = c-'0';
+                if (num > last){
+                    secondlast = last ;
+                    last = num;
                 }
-                else ans.push_back(s[i]-'0');
+                else if (num < last && num >secondlast){
+                    secondlast = num;
+                }
             }
         }
-        sort (ans.rbegin(),ans.rend());
-        if (ans.size() < 2) return -1;
-        else return ans[1];
+        return secondlast;
     }
 };
